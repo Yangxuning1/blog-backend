@@ -1,0 +1,17 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: blog-backend
+  datasource:
+    url: "${DB_URL:jdbc:mysql://localhost:3306/Blog?useUnicode=true&characterEncoding=utf8&serverTimezone=UTC}"
+    username: ${DB_USERNAME:morrow_dev}
+    password: ${DB_PASSWORD:}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  flyway:
+    enabled: true
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
