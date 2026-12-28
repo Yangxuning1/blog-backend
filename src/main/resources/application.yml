@@ -15,3 +15,15 @@ spring:
 mybatis-plus:
   configuration:
     map-underscore-to-camel-case: true
+
+app:
+  cookie:
+    secure: ${COOKIE_SECURE:false}
+
+#  token
+jwt:
+  secret: ${JWT_SECRET:morrow-blog-local-dev-secret-key-change-me-0123456789}
+#  有效期30分钟
+  access-token-expiration: 1800000
+#  刷新时间14天
+  refresh-token-expiration: 1209600000
